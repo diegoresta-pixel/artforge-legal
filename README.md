@@ -10,6 +10,7 @@ artifacts — Blueprints, code, and test cases — using a pipeline of AI agents
 
 - [Privacy Policy](./privacy-policy.md)
 - [Terms of Use](./terms-of-service.md)
+- [Security Statement](./security-statement.md)
 
 ## Contact
 
